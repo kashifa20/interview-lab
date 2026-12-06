@@ -1,0 +1,24 @@
+Name: Kashifa
+Roll Number: 101
+Marks: 85
+Result: Pass
+
+Name: Ayesha
+Roll Number: 102
+Marks: 35
+Result: Fail
+
+Name: Rahul
+Roll Number: 103
+Marks: 72
+Result: Pass
+
+Total Students: 3
+Average Marks: 64
+
+Edge Case Testing:
+85 marks: Pass
+40 marks: Pass
+39 marks: Fail
+0 marks: Fail
+100 marks: Pass
