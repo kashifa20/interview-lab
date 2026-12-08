@@ -1,17 +1,15 @@
-
 # Interview Preparation Lab
 
-This repository contains my hands-on learning and
-implementations for software engineering interviews.
+This repository contains my hands-on learning and implementations for software engineering interviews.
 
-I focus on understanding concepts, implementing them
-independently and documenting important interview questions.
+I focus on understanding concepts, implementing them independently and documenting important interview questions.
 
 ## Learning Progress
 
 | Date | Concept | Implementation | Link |
 |---|---|---|---|
 | 2026-12-06 | OOP Fundamentals | Student Management System | [Code](01-oop/student-management) |
+| 2026-12-08 | DBMS and SQL Fundamentals | College Database | [Code](02-dbms-sql/college-database) |
 
 ## Topics
 
