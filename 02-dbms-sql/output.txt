@@ -1,0 +1,39 @@
+COLLEGE DATABASE MANAGEMENT SYSTEM
+Database: college_lab
+DBMS: PostgreSQL
+
+1. TABLE CREATION
+Departments table: Created successfully.
+Students table: Created successfully.
+
+2. INSERTED RECORDS
+Departments:
+1 - CSE
+2 - IT
+3 - ECE
+
+Students:
+101 - Kashifa - 85 - CSE
+102 - Ayesha - 45 - CSE
+103 - Rahul - 72 - IT
+104 - Sara - 90 - IT
+
+3. SQL OPERATIONS
+SELECT - Displayed student records.
+WHERE - Filtered students by marks.
+ORDER BY - Sorted students by marks.
+INNER JOIN - Combined student and department details.
+GROUP BY - Grouped students by department.
+HAVING - Filtered grouped results.
+DISTINCT - Displayed unique department IDs.
+Aggregate functions - Calculated COUNT, AVG, MAX and MIN.
+BETWEEN, IN and LIKE - Practised filtering.
+
+4. CONSTRAINT TESTING
+PRIMARY KEY - Duplicate ID rejected.
+CHECK - Marks above 100 rejected.
+FOREIGN KEY - Invalid department ID rejected.
+
+5. FINAL RESULT
+Successfully created and tested a College Database
+Management System using PostgreSQL.
